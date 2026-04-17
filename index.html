@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Login</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<div class="container">
+
+<h2>User Login</h2>
+
+<input type="email" id="loginEmail" placeholder="Enter Email">
+
+<div class="password-box">
+
+<input type="password" id="loginPassword" placeholder="Enter Password">
+
+<span onclick="togglePassword()">👁</span>
+
+</div>
+
+<a class="forgot" href="forgot.html">Forgot Password?</a>
+
+<button onclick="login()">Login</button>
+
+<div class="divider">OR</div>
+
+<button class="pinterest" onclick="pinterestLogin()">
+Login with Pinterest
+</button><br><br>
+
+<p>Don't have an account?</p><br>
+
+<a href="register.html">Register Here</a>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
